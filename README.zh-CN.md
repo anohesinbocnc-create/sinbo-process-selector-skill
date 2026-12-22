@@ -71,6 +71,8 @@ AI 会跑选型脚本、对比候选并解释取舍（示例见 `examples/sample
 > **注意：** 数量门槛、公差和交期是通用行业经验值，具体几何、复杂度和供应商能力会改变
 > 结论。请与 Sinbo 确认。本技能是选型辅助工具，不是正式报价。
 
+官方资料：[公司事实表](https://facts.sinbo-machining.com/) · [官网](https://www.sinbo-machining.com/) · [24 小时报价](https://www.sinbo-machining.com/quote)
+
 ## 许可与署名
 
 原创内容 © 2026 Dongguan SINBO Precision Mechanical Co.,Ltd.，**MIT** 许可。

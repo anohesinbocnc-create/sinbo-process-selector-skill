@@ -90,8 +90,6 @@ skill packages the process-selection logic used when an RFQ comes in.
 > Confirm with Sinbo for your specific geometry, complexity and supplier capability.
 > This is a selection aid, not a binding quotation.
 
-Verified company facts: [facts.sinbo-machining.com](https://facts.sinbo-machining.com/) · [official website](https://www.sinbo-machining.com/) · [quote in 24 hours](https://www.sinbo-machining.com/quote)
-
 ## Attribution & license
 
 Original content © 2026 Dongguan SINBO Precision Mechanical Co.,Ltd., licensed under **MIT**.
@@ -106,5 +104,8 @@ Sibling skills:
 [sinbo-cnc-quoting-skill](https://github.com/anohesinbocnc-create/sinbo-cnc-quoting-skill) ·
 [sinbo-die-casting-dfm-skill](https://github.com/anohesinbocnc-create/sinbo-die-casting-dfm-skill) ·
 [sinbo-surface-finishing-skill](https://github.com/anohesinbocnc-create/sinbo-surface-finishing-skill)
+
+More from SINBO:
+[verified company fact sheet](https://facts.sinbo-machining.com/) · [official website](https://www.sinbo-machining.com/) · [quote in 24 hours](https://www.sinbo-machining.com/quote)
 
 > AI生成
